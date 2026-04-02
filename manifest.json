@@ -1,0 +1,28 @@
+{
+  "name": "BOSS MARIO - Pixel Platformer Game",
+  "short_name": "BOSS MARIO",
+  "description": "A retro pixel platformer game featuring Boss Mario with smooth controls and challenging levels.",
+  "start_url": "./boss.html",
+  "display": "standalone",
+  "background_color": "#1a0a2e",
+  "theme_color": "#ffd700",
+  "orientation": "landscape",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "BOSS.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "BOSS.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games", "entertainment"],
+  "lang": "en",
+  "dir": "ltr"
+}
